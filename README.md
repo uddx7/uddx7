@@ -6,22 +6,21 @@
 
 <p align="center">
   <a href="https://x.com/O1kg_">X / Twitter</a>
+  · <a href="mailto:hello@omar7.sa">hello@omar7.sa</a>
   · Jeddah
+  · عربي / English
 </p>
 
 ## Featured
 
 **[davish](https://davish.app)** — your server, as a desktop. Lightweight SSH client with an OS-like UI.  
-[repo](https://github.com/uddx7/davish)
+[repo](https://github.com/2hjaito/davish)
 
 ## Projects
 
 | Project | What it is |
 | --- | --- |
-| [Argus](https://argustask.com) | Modern Windows task manager (Rust) · [repo](https://github.com/uddx7/Argus) |
-| [oh-my-hermes](https://omher.app/) | Ultrawork agent with AI coworkers · [repo](https://github.com/uddx7/oh-my-hermes) |
-| [orism-mcp](https://github.com/uddx7/orism-mcp) | Open skills MCP — bilingual AI skills & installer |
-| [t3code](https://t3.codes) | Control Claude Code, Codex & more from any device · [repo](https://github.com/uddx7/t3code) |
+| [Argus](https://argustask.com) | Modern Windows task manager (Rust) · [repo](https://github.com/Ray-lea/Argus) |
 
 ## Stats
 
